@@ -1,0 +1,8 @@
+__________________________________________________________________________________________________________
+31 Agustus 2025
+- Role Feature base on tier bisnis (Basic, Pro, Enterprise)
+  - Basic: Overview, AP/AR
+  - Pro: Overview - Forecasting
+  - Enterprise Semua nya
+- Untuk pro forecasting nya cuman current year saja (jadi kalo udah akhir tahun mereka ga bisa ngapa2in)
+__________________________________________________________________________________________________________
